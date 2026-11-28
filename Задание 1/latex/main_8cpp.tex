@@ -1,0 +1,84 @@
+\doxysection{Файл main.\+cpp}
+\hypertarget{main_8cpp}{}\label{main_8cpp}\index{main.cpp@{main.cpp}}
+
+
+Главный модуль программы с пользовательским интерфейсом для шифра Гронсфельда.  
+
+
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$locale$>$}\newline
+{\ttfamily \#include $<$limits$>$}\newline
+{\ttfamily \#include $<$stdexcept$>$}\newline
+{\ttfamily \#include "{}mod\+Alpha\+Cipher.\+h"{}}\newline
+Граф включаемых заголовочных файлов для main.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{main_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Функции}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{main_8cpp_a764ea4e4feb52bce5ca61574a62dac46}{is\+Valid}} (const wstring \&s)
+\begin{DoxyCompactList}\small\item\em Проверка строки на допустимые символы. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}} ()
+\begin{DoxyCompactList}\small\item\em Точка входа в программу. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Главный модуль программы с пользовательским интерфейсом для шифра Гронсфельда. 
+
+Реализует диалоговый интерфейс для взаимодействия с пользователем\+: ввод ключа, выбор операции (зашифрование/расшифрование) и обработка текста. Выполняет первичную валидацию входных данных и обработку исключений, возбуждаемых модулем \doxylink{classmodAlphaCipher}{mod\+Alpha\+Cipher}. \begin{DoxyAuthor}{Автор}
+Андрюшкина А.\+А. 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Версия}
+1.\+0 
+\end{DoxyVersion}
+\begin{DoxyDate}{Дата}
+28.\+11.\+2026 
+\end{DoxyDate}
+\begin{DoxyCopyright}{Авторство}
+ИБСТ ПГУ 
+\end{DoxyCopyright}
+
+
+\doxysubsection{Функции}
+\Hypertarget{main_8cpp_a764ea4e4feb52bce5ca61574a62dac46}\label{main_8cpp_a764ea4e4feb52bce5ca61574a62dac46} 
+\index{main.cpp@{main.cpp}!isValid@{isValid}}
+\index{isValid@{isValid}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{isValid()}{isValid()}}
+{\footnotesize\ttfamily bool is\+Valid (\begin{DoxyParamCaption}\item[{const wstring \&}]{s }\end{DoxyParamCaption})}
+
+
+
+Проверка строки на допустимые символы. 
+
+Проверяет, что все символы строки находятся в диапазоне от L\textquotesingle{}А\textquotesingle{} до L\textquotesingle{}Я\textquotesingle{} (русский алфавит в верхнем регистре). 
+\begin{DoxyParams}{Аргументы}
+{\em s} & Проверяемая строка. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если строка содержит только допустимые символы; false в противном случае. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}\label{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4} 
+\index{main.cpp@{main.cpp}!main@{main}}
+\index{main@{main}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily int main (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Точка входа в программу. 
+
+Устанавливает локаль ru\+\_\+\+RU.\+UTF-\/8 для корректной работы с кириллицей. Запрашивает у пользователя ключ шифрования, создаёт экземпляр \doxylink{classmodAlphaCipher}{mod\+Alpha\+Cipher} и входит в цикл обработки команд\+:
+\begin{DoxyItemize}
+\item 0\+: выход из программы;
+\item 1\+: зашифрование введённого текста;
+\item 2\+: расшифрование введённого текста. Все исключения перехватываются блоком catch и выводятся в cerr. \begin{DoxyReturn}{Возвращает}
+0 при успешном завершении, 1 при возникновении ошибки. 
+\end{DoxyReturn}
+
+\end{DoxyItemize}

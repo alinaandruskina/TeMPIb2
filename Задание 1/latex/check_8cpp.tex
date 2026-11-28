@@ -1,0 +1,59 @@
+\doxysection{Файл check.\+cpp}
+\hypertarget{check_8cpp}{}\label{check_8cpp}\index{check.cpp@{check.cpp}}
+
+
+Главный модуль тестирования шифра Гронсфельда.  
+
+
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$locale$>$}\newline
+{\ttfamily \#include "{}mod\+Alpha\+Cipher.\+h"{}}\newline
+Граф включаемых заголовочных файлов для check.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{check_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Функции}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{check_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}} ()
+\begin{DoxyCompactList}\small\item\em Точка входа в программу тестирования. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Главный модуль тестирования шифра Гронсфельда. 
+
+Программа выполняет проверку корректности работы модуля \doxylink{classmodAlphaCipher}{mod\+Alpha\+Cipher} на заданной паре "{}ключ-\/текст"{}. Осуществляет зашифрование и последующее расшифрование, сравнивая результат с ожидаемым значением. Демонстрирует базовое использование API класса \doxylink{classmodAlphaCipher}{mod\+Alpha\+Cipher}. \begin{DoxyAuthor}{Автор}
+Андрюшкина А.\+А. 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Версия}
+1.\+0 
+\end{DoxyVersion}
+\begin{DoxyDate}{Дата}
+28.\+11.\+2026 
+\end{DoxyDate}
+\begin{DoxyCopyright}{Авторство}
+ИБСТ ПГУ 
+\end{DoxyCopyright}
+
+
+\doxysubsection{Функции}
+\Hypertarget{check_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}\label{check_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4} 
+\index{check.cpp@{check.cpp}!main@{main}}
+\index{main@{main}!check.cpp@{check.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily int main (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Точка входа в программу тестирования. 
+
+Устанавливает локаль ru\+\_\+\+RU.\+UTF-\/8 для корректной работы с кириллицей. Создает экземпляр шифратора с ключом "{}ПРИВЕТ"{}, зашифровывает текст "{}РУКА"{}, затем расшифровывает полученный шифротекст. Выводит результаты в консоль и проверяет соответствие шифротекста и восстановленного текста эталонным значениям. \begin{DoxyReturn}{Возвращает}
+0 при успешном завершении, иначе код ошибки. 
+\end{DoxyReturn}
+\begin{DoxyNote}{Заметки}
+Ожидаемый шифротекст для ключа "{}ПРИВЕТ"{} и текста "{}РУКА"{}\+: ЯГТВ. 
+\end{DoxyNote}

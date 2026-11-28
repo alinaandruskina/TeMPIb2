@@ -1,0 +1,9 @@
+<map id="modAlphaCipher.h" name="modAlphaCipher.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл модуля шифрования методом Гронсфельда." alt="" coords="87,5,229,31"/>
+<area shape="rect" id="Node000002" href="$check_8cpp.html" title="Главный модуль тестирования шифра Гронсфельда." alt="" coords="5,79,92,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,40,68,81,65,76,128,36"/>
+<area shape="rect" id="Node000003" href="$main_8cpp.html" title="Главный модуль программы с пользовательским интерфейсом для шифра Гронсфельда." alt="" coords="117,79,199,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="161,44,161,79,155,79,155,44"/>
+<area shape="rect" id="Node000004" href="$modAlphaCipher_8cpp.html" title="Файл реализации модуля шифрования методом Гронсфельда." alt="" coords="224,79,380,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="194,34,280,76,277,81,192,39"/>
+</map>

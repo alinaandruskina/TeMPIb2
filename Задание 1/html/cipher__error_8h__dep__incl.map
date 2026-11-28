@@ -1,0 +1,11 @@
+<map id="cipher_error.h" name="cipher_error.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл класса пользовательского исключения." alt="" coords="103,5,213,31"/>
+<area shape="rect" id="Node000002" href="$modAlphaCipher_8h.html" title="Заголовочный файл модуля шифрования методом Гронсфельда." alt="" coords="87,79,229,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="161,44,161,79,155,79,155,44"/>
+<area shape="rect" id="Node000003" href="$check_8cpp.html" title="Главный модуль тестирования шифра Гронсфельда." alt="" coords="5,152,92,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="130,114,68,154,65,150,128,109"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html" title="Главный модуль программы с пользовательским интерфейсом для шифра Гронсфельда." alt="" coords="117,152,199,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="161,118,161,152,155,152,155,118"/>
+<area shape="rect" id="Node000005" href="$modAlphaCipher_8cpp.html" title="Файл реализации модуля шифрования методом Гронсфельда." alt="" coords="224,152,380,177"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="194,108,280,149,277,154,192,112"/>
+</map>
