@@ -1,0 +1,9 @@
+<map id="modBetaCipher.h" name="modBetaCipher.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл модуля шифрования табличной маршрутной перестановкой." alt="" coords="119,5,254,31"/>
+<area shape="rect" id="Node000002" href="$main_8cpp.html" title="Главный модуль программы с пользовательским интерфейсом для шифра табличной маршрутной перестановки." alt="" coords="5,79,88,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,39,71,81,68,76,151,34"/>
+<area shape="rect" id="Node000003" href="$modBetaCipher_8cpp.html" title="Файл реализации модуля шифрования табличной маршрутной перестановкой." alt="" coords="112,79,261,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="189,44,189,79,184,79,184,44"/>
+<area shape="rect" id="Node000004" href="$test__beta_8cpp.html" title="Файл модульных тестов для модуля шифрования табличной маршрутной перестановкой." alt="" coords="286,79,397,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="225,34,317,76,315,81,223,39"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="cipher_error.h" name="cipher_error.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл класса пользовательского исключения для модулей шифрования." alt="" coords="131,5,242,31"/>
+<area shape="rect" id="Node000002" href="$modBetaCipher_8h.html" title="Заголовочный файл модуля шифрования табличной маршрутной перестановкой." alt="" coords="119,79,254,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="189,44,189,79,184,79,184,44"/>
+<area shape="rect" id="Node000003" href="$main_8cpp.html" title="Главный модуль программы с пользовательским интерфейсом для шифра табличной маршрутной перестановки." alt="" coords="5,152,88,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="153,113,71,154,68,149,151,108"/>
+<area shape="rect" id="Node000004" href="$modBetaCipher_8cpp.html" title="Файл реализации модуля шифрования табличной маршрутной перестановкой." alt="" coords="112,152,261,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="189,118,189,152,184,152,184,118"/>
+<area shape="rect" id="Node000005" href="$test__beta_8cpp.html" title="Файл модульных тестов для модуля шифрования табличной маршрутной перестановкой." alt="" coords="286,152,397,177"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="225,107,317,149,315,154,223,112"/>
+</map>

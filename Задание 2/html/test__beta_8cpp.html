@@ -1,0 +1,250 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Шифромание методом маршрутной перестановки: Файл test_beta.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Шифромание методом маршрутной перестановки
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Классы</a> &#124;
+<a href="#func-members">Функции</a>  </div>
+  <div class="headertitle"><div class="title">Файл test_beta.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Файл модульных тестов для модуля шифрования табличной маршрутной перестановкой.  
+<a href="#details">Подробнее...</a></p>
+<div class="textblock"><code>#include &lt;UnitTest++/UnitTest++.h&gt;</code><br />
+<code>#include &lt;locale&gt;</code><br />
+<code>#include &quot;<a class="el" href="modBetaCipher_8h_source.html">modBetaCipher.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Граф включаемых заголовочных файлов для test_beta.cpp:</div>
+<div class="dyncontent">
+<div class="center"><img src="test__beta_8cpp__incl.png" border="0" usemap="#atest__beta_8cpp" alt=""/></div>
+<map name="atest__beta_8cpp" id="atest__beta_8cpp">
+<area shape="rect" title="Файл модульных тестов для модуля шифрования табличной маршрутной перестановкой." alt="" coords="193,5,304,31"/>
+<area shape="rect" title=" " alt="" coords="5,79,193,104"/>
+<area shape="poly" title=" " alt="" coords="226,33,137,75,135,70,224,28"/>
+<area shape="rect" title=" " alt="" coords="218,79,279,104"/>
+<area shape="poly" title=" " alt="" coords="251,31,251,65,246,65,246,31"/>
+<area shape="rect" href="modBetaCipher_8h.html" title="Заголовочный файл модуля шифрования табличной маршрутной перестановкой." alt="" coords="304,79,439,104"/>
+<area shape="poly" title=" " alt="" coords="270,28,341,69,338,74,267,33"/>
+<area shape="rect" title=" " alt="" coords="306,225,365,251"/>
+<area shape="poly" title=" " alt="" coords="336,107,302,125,287,138,275,153,272,170,278,186,291,202,307,215,303,219,287,205,273,189,266,170,270,151,283,134,299,120,334,102"/>
+<area shape="rect" title=" " alt="" coords="285,152,348,177"/>
+<area shape="poly" title=" " alt="" coords="364,106,336,143,332,140,360,103"/>
+<area shape="rect" title=" " alt="" coords="431,225,517,251"/>
+<area shape="poly" title=" " alt="" coords="426,102,465,120,483,133,498,151,503,166,503,183,492,214,487,212,498,182,498,167,493,153,480,137,463,124,424,107"/>
+<area shape="rect" href="cipher__error_8h.html" title="Заголовочный файл класса пользовательского исключения для модулей шифрования." alt="" coords="372,152,483,177"/>
+<area shape="poly" title=" " alt="" coords="383,103,412,140,408,143,378,106"/>
+<area shape="poly" title=" " alt="" coords="414,179,363,219,359,215,411,175"/>
+<area shape="poly" title=" " alt="" coords="437,176,461,212,457,215,433,179"/>
+</map>
+</div>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Классы</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structKey3__fixture.html">Key3_fixture</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Фикстура для тестов с ключом 3.  <a href="structKey3__fixture.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:a10d055a475413a0256547b41abbf970d" id="r_a10d055a475413a0256547b41abbf970d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="test__beta_8cpp.html#a10d055a475413a0256547b41abbf970d">SUITE</a> (KeyTest)</td></tr>
+<tr class="memdesc:a10d055a475413a0256547b41abbf970d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Набор тестов для конструктора <a class="el" href="classmodBetaCipher.html" title="Шифрование методом табличной маршрутной перестановки.">modBetaCipher</a>.  <br /></td></tr>
+<tr class="separator:a10d055a475413a0256547b41abbf970d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a965686b3dd5f389de483a13d946c7e98" id="r_a965686b3dd5f389de483a13d946c7e98"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="test__beta_8cpp.html#a965686b3dd5f389de483a13d946c7e98">SUITE</a> (EncryptTest)</td></tr>
+<tr class="memdesc:a965686b3dd5f389de483a13d946c7e98"><td class="mdescLeft">&#160;</td><td class="mdescRight">Набор тестов для метода encrypt().  <br /></td></tr>
+<tr class="separator:a965686b3dd5f389de483a13d946c7e98"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e94e37c8411fe2be8c274d87df13db4" id="r_a5e94e37c8411fe2be8c274d87df13db4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="test__beta_8cpp.html#a5e94e37c8411fe2be8c274d87df13db4">SUITE</a> (DecryptTest)</td></tr>
+<tr class="memdesc:a5e94e37c8411fe2be8c274d87df13db4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Набор тестов для метода decrypt().  <br /></td></tr>
+<tr class="separator:a5e94e37c8411fe2be8c274d87df13db4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d3931969ace7bae264b56d5d283ec5f" id="r_a5d3931969ace7bae264b56d5d283ec5f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="test__beta_8cpp.html#a5d3931969ace7bae264b56d5d283ec5f">SUITE</a> (CycleTest)</td></tr>
+<tr class="memdesc:a5d3931969ace7bae264b56d5d283ec5f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Набор тестов на цикличность (encrypt + decrypt).  <br /></td></tr>
+<tr class="separator:a5d3931969ace7bae264b56d5d283ec5f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae66f6b31b5ad750f1fe042a706a4e3d4" id="r_ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="test__beta_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a> ()</td></tr>
+<tr class="memdesc:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Точка входа в программу тестирования.  <br /></td></tr>
+<tr class="separator:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Файл модульных тестов для модуля шифрования табличной маршрутной перестановкой. </p>
+<p>Содержит тестовые сценарии для конструктора, методов encrypt() и decrypt() класса <a class="el" href="classmodBetaCipher.html" title="Шифрование методом табличной маршрутной перестановки.">modBetaCipher</a>, а также тесты на цикличность (encrypt+decrypt). Использует фреймворк UnitTest++. </p><dl class="section author"><dt>Автор</dt><dd>Андрюшкина А.А. </dd></dl>
+<dl class="section version"><dt>Версия</dt><dd>1.0 </dd></dl>
+<dl class="section date"><dt>Дата</dt><dd>28.11.2026 </dd></dl>
+<dl class="section copyright"><dt>Авторство</dt><dd>ИБСТ ПГУ </dd></dl>
+</div><h2 class="groupheader">Функции</h2>
+<a id="ae66f6b31b5ad750f1fe042a706a4e3d4" name="ae66f6b31b5ad750f1fe042a706a4e3d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae66f6b31b5ad750f1fe042a706a4e3d4">&#9670;&#160;</a></span>main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int main </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Точка входа в программу тестирования. </p>
+<p>Устанавливает локаль ru_RU.UTF-8 и запускает все тесты UnitTest++. </p><dl class="section return"><dt>Возвращает</dt><dd>Код возврата: 0 если все тесты пройдены, иначе код ошибки. </dd></dl>
+
+</div>
+</div>
+<a id="a5d3931969ace7bae264b56d5d283ec5f" name="a5d3931969ace7bae264b56d5d283ec5f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d3931969ace7bae264b56d5d283ec5f">&#9670;&#160;</a></span>SUITE() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">SUITE </td>
+          <td>(</td>
+          <td class="paramtype">CycleTest&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Набор тестов на цикличность (encrypt + decrypt). </p>
+<p>Проверяет, что расшифрование зашифрованного текста возвращает исходный текст для различных длин и ключей. </p>
+
+</div>
+</div>
+<a id="a5e94e37c8411fe2be8c274d87df13db4" name="a5e94e37c8411fe2be8c274d87df13db4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e94e37c8411fe2be8c274d87df13db4">&#9670;&#160;</a></span>SUITE() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">SUITE </td>
+          <td>(</td>
+          <td class="paramtype">DecryptTest&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Набор тестов для метода decrypt(). </p>
+<p>Проверяет расшифрование при полном и неполном заполнении таблицы, с пустой строкой, одной строкой таблицы и минимальным текстом. </p>
+
+</div>
+</div>
+<a id="a965686b3dd5f389de483a13d946c7e98" name="a965686b3dd5f389de483a13d946c7e98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a965686b3dd5f389de483a13d946c7e98">&#9670;&#160;</a></span>SUITE() <span class="overload">[3/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">SUITE </td>
+          <td>(</td>
+          <td class="paramtype">EncryptTest&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Набор тестов для метода encrypt(). </p>
+<p>Проверяет зашифрование при полном и неполном заполнении таблицы, с одним символом, пустой строкой и минимальным текстом. </p>
+
+</div>
+</div>
+<a id="a10d055a475413a0256547b41abbf970d" name="a10d055a475413a0256547b41abbf970d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10d055a475413a0256547b41abbf970d">&#9670;&#160;</a></span>SUITE() <span class="overload">[4/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">SUITE </td>
+          <td>(</td>
+          <td class="paramtype">KeyTest&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Набор тестов для конструктора <a class="el" href="classmodBetaCipher.html" title="Шифрование методом табличной маршрутной перестановки.">modBetaCipher</a>. </p>
+<p>Проверяет создание объекта с валидными и невалидными ключами. </p>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

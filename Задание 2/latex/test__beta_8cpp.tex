@@ -1,0 +1,110 @@
+\doxysection{Файл test\+\_\+beta.\+cpp}
+\hypertarget{test__beta_8cpp}{}\label{test__beta_8cpp}\index{test\_beta.cpp@{test\_beta.cpp}}
+
+
+Файл модульных тестов для модуля шифрования табличной маршрутной перестановкой.  
+
+
+{\ttfamily \#include $<$Unit\+Test++/\+Unit\+Test++.\+h$>$}\newline
+{\ttfamily \#include $<$locale$>$}\newline
+{\ttfamily \#include "{}mod\+Beta\+Cipher.\+h"{}}\newline
+Граф включаемых заголовочных файлов для test\+\_\+beta.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{test__beta_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Классы}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structKey3__fixture}{Key3\+\_\+fixture}}
+\begin{DoxyCompactList}\small\item\em Фикстура для тестов с ключом 3. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Функции}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{test__beta_8cpp_a10d055a475413a0256547b41abbf970d}{SUITE}} (Key\+Test)
+\begin{DoxyCompactList}\small\item\em Набор тестов для конструктора \doxylink{classmodBetaCipher}{mod\+Beta\+Cipher}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{test__beta_8cpp_a965686b3dd5f389de483a13d946c7e98}{SUITE}} (Encrypt\+Test)
+\begin{DoxyCompactList}\small\item\em Набор тестов для метода encrypt(). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{test__beta_8cpp_a5e94e37c8411fe2be8c274d87df13db4}{SUITE}} (Decrypt\+Test)
+\begin{DoxyCompactList}\small\item\em Набор тестов для метода decrypt(). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{test__beta_8cpp_a5d3931969ace7bae264b56d5d283ec5f}{SUITE}} (Cycle\+Test)
+\begin{DoxyCompactList}\small\item\em Набор тестов на цикличность (encrypt + decrypt). \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{test__beta_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}} ()
+\begin{DoxyCompactList}\small\item\em Точка входа в программу тестирования. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Файл модульных тестов для модуля шифрования табличной маршрутной перестановкой. 
+
+Содержит тестовые сценарии для конструктора, методов encrypt() и decrypt() класса \doxylink{classmodBetaCipher}{mod\+Beta\+Cipher}, а также тесты на цикличность (encrypt+decrypt). Использует фреймворк Unit\+Test++. \begin{DoxyAuthor}{Автор}
+Андрюшкина А.\+А. 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Версия}
+1.\+0 
+\end{DoxyVersion}
+\begin{DoxyDate}{Дата}
+28.\+11.\+2026 
+\end{DoxyDate}
+\begin{DoxyCopyright}{Авторство}
+ИБСТ ПГУ 
+\end{DoxyCopyright}
+
+
+\doxysubsection{Функции}
+\Hypertarget{test__beta_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}\label{test__beta_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4} 
+\index{test\_beta.cpp@{test\_beta.cpp}!main@{main}}
+\index{main@{main}!test\_beta.cpp@{test\_beta.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily int main (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Точка входа в программу тестирования. 
+
+Устанавливает локаль ru\+\_\+\+RU.\+UTF-\/8 и запускает все тесты Unit\+Test++. \begin{DoxyReturn}{Возвращает}
+Код возврата\+: 0 если все тесты пройдены, иначе код ошибки. 
+\end{DoxyReturn}
+\Hypertarget{test__beta_8cpp_a5d3931969ace7bae264b56d5d283ec5f}\label{test__beta_8cpp_a5d3931969ace7bae264b56d5d283ec5f} 
+\index{test\_beta.cpp@{test\_beta.cpp}!SUITE@{SUITE}}
+\index{SUITE@{SUITE}!test\_beta.cpp@{test\_beta.cpp}}
+\doxysubsubsection{\texorpdfstring{SUITE()}{SUITE()}\hspace{0.1cm}{\footnotesize\ttfamily [1/4]}}
+{\footnotesize\ttfamily SUITE (\begin{DoxyParamCaption}\item[{Cycle\+Test}]{ }\end{DoxyParamCaption})}
+
+
+
+Набор тестов на цикличность (encrypt + decrypt). 
+
+Проверяет, что расшифрование зашифрованного текста возвращает исходный текст для различных длин и ключей. \Hypertarget{test__beta_8cpp_a5e94e37c8411fe2be8c274d87df13db4}\label{test__beta_8cpp_a5e94e37c8411fe2be8c274d87df13db4} 
+\index{test\_beta.cpp@{test\_beta.cpp}!SUITE@{SUITE}}
+\index{SUITE@{SUITE}!test\_beta.cpp@{test\_beta.cpp}}
+\doxysubsubsection{\texorpdfstring{SUITE()}{SUITE()}\hspace{0.1cm}{\footnotesize\ttfamily [2/4]}}
+{\footnotesize\ttfamily SUITE (\begin{DoxyParamCaption}\item[{Decrypt\+Test}]{ }\end{DoxyParamCaption})}
+
+
+
+Набор тестов для метода decrypt(). 
+
+Проверяет расшифрование при полном и неполном заполнении таблицы, с пустой строкой, одной строкой таблицы и минимальным текстом. \Hypertarget{test__beta_8cpp_a965686b3dd5f389de483a13d946c7e98}\label{test__beta_8cpp_a965686b3dd5f389de483a13d946c7e98} 
+\index{test\_beta.cpp@{test\_beta.cpp}!SUITE@{SUITE}}
+\index{SUITE@{SUITE}!test\_beta.cpp@{test\_beta.cpp}}
+\doxysubsubsection{\texorpdfstring{SUITE()}{SUITE()}\hspace{0.1cm}{\footnotesize\ttfamily [3/4]}}
+{\footnotesize\ttfamily SUITE (\begin{DoxyParamCaption}\item[{Encrypt\+Test}]{ }\end{DoxyParamCaption})}
+
+
+
+Набор тестов для метода encrypt(). 
+
+Проверяет зашифрование при полном и неполном заполнении таблицы, с одним символом, пустой строкой и минимальным текстом. \Hypertarget{test__beta_8cpp_a10d055a475413a0256547b41abbf970d}\label{test__beta_8cpp_a10d055a475413a0256547b41abbf970d} 
+\index{test\_beta.cpp@{test\_beta.cpp}!SUITE@{SUITE}}
+\index{SUITE@{SUITE}!test\_beta.cpp@{test\_beta.cpp}}
+\doxysubsubsection{\texorpdfstring{SUITE()}{SUITE()}\hspace{0.1cm}{\footnotesize\ttfamily [4/4]}}
+{\footnotesize\ttfamily SUITE (\begin{DoxyParamCaption}\item[{Key\+Test}]{ }\end{DoxyParamCaption})}
+
+
+
+Набор тестов для конструктора \doxylink{classmodBetaCipher}{mod\+Beta\+Cipher}. 
+
+Проверяет создание объекта с валидными и невалидными ключами. 

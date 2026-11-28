@@ -1,15 +1,52 @@
+/** @file modBetaCipher.h
+ *  @brief Заголовочный файл модуля шифрования табличной маршрутной перестановкой.
+ *  @details Реализует класс modBetaCipher для зашифрования и расшифрования 
+ *           русскоязычных сообщений методом табличной маршрутной перестановки.
+ *           Маршрут записи: слева направо, сверху вниз.
+ *           Маршрут считывания: сверху вниз, справа налево.
+ *           Ключ определяет количество столбцов таблицы.
+ *  @author Андрюшкина А.А.
+ *  @version 1.0
+ *  @date 28.11.2026
+ *  @copyright ИБСТ ПГУ
+ */
 #pragma once
 #include <string>
 #include <vector>
+#include <stdexcept>
 #include "cipher_error.h"
 
+/** @class modBetaCipher
+ *  @brief Шифрование методом табличной маршрутной перестановки.
+ *  @details Класс реализует алгоритм табличной маршрутной перестановки.
+ *           Текст записывается в таблицу построчно слева направо, 
+ *           а считывается по столбцам справа налево сверху вниз.
+ *           Ключ — количество столбцов таблицы (должно быть >= 2).
+ */
 class modBetaCipher {
 private:
-    unsigned cols;
+    unsigned cols; ///< Количество столбцов таблицы (ключ)
 
 public:
-    modBetaCipher() = delete;
+    modBetaCipher() = delete; ///< Конструктор по умолчанию запрещен.
+
+    /** @brief Конструктор шифратора.
+     *  @param key Количество столбцов таблицы (должно быть >= 2).
+     *  @throw cipher_error Если ключ меньше 2.
+     */
     modBetaCipher(unsigned key);
+
+    /** @brief Зашифрование текста.
+     *  @param text Открытый текст (только заглавные русские буквы).
+     *  @return Шифротекст.
+     *  @throw cipher_error Если текст пуст.
+     */
     std::wstring encrypt(const std::wstring& text);
+
+    /** @brief Расшифрование текста.
+     *  @param text Шифротекст (только заглавные русские буквы).
+     *  @return Открытый текст.
+     *  @throw cipher_error Если текст пуст.
+     */
     std::wstring decrypt(const std::wstring& text);
 };

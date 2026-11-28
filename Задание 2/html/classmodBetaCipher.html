@@ -1,0 +1,272 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Шифромание методом маршрутной перестановки: Класс modBetaCipher</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Шифромание методом маршрутной перестановки
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="classmodBetaCipher-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс modBetaCipher</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Шифрование методом табличной маршрутной перестановки.  
+ <a href="classmodBetaCipher.html#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="modBetaCipher_8h_source.html">modBetaCipher.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a638076643fd15865ec4f6245acdde08e" id="r_a638076643fd15865ec4f6245acdde08e"><td class="memItemLeft" align="right" valign="top"><a id="a638076643fd15865ec4f6245acdde08e" name="a638076643fd15865ec4f6245acdde08e"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>modBetaCipher</b> ()=delete</td></tr>
+<tr class="memdesc:a638076643fd15865ec4f6245acdde08e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор по умолчанию запрещен. <br /></td></tr>
+<tr class="separator:a638076643fd15865ec4f6245acdde08e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a189d0948685fe8d6e7548b01db45ae" id="r_a0a189d0948685fe8d6e7548b01db45ae"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodBetaCipher.html#a0a189d0948685fe8d6e7548b01db45ae">modBetaCipher</a> (unsigned key)</td></tr>
+<tr class="memdesc:a0a189d0948685fe8d6e7548b01db45ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор шифратора.  <br /></td></tr>
+<tr class="separator:a0a189d0948685fe8d6e7548b01db45ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d33c522321b4ffe61c771ae8e717c9c" id="r_a0d33c522321b4ffe61c771ae8e717c9c"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodBetaCipher.html#a0d33c522321b4ffe61c771ae8e717c9c">encrypt</a> (const std::wstring &amp;text)</td></tr>
+<tr class="memdesc:a0d33c522321b4ffe61c771ae8e717c9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Зашифрование текста.  <br /></td></tr>
+<tr class="separator:a0d33c522321b4ffe61c771ae8e717c9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7193827c1507ed8bd8eb49903a12d5b3" id="r_a7193827c1507ed8bd8eb49903a12d5b3"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmodBetaCipher.html#a7193827c1507ed8bd8eb49903a12d5b3">decrypt</a> (const std::wstring &amp;text)</td></tr>
+<tr class="memdesc:a7193827c1507ed8bd8eb49903a12d5b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Расшифрование текста.  <br /></td></tr>
+<tr class="separator:a7193827c1507ed8bd8eb49903a12d5b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a189d0948685fe8d6e7548b01db45ae" id="r_a0a189d0948685fe8d6e7548b01db45ae"><td class="memItemLeft" align="right" valign="top"><a id="a0a189d0948685fe8d6e7548b01db45ae" name="a0a189d0948685fe8d6e7548b01db45ae"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>modBetaCipher</b> (unsigned key)</td></tr>
+<tr class="separator:a0a189d0948685fe8d6e7548b01db45ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d33c522321b4ffe61c771ae8e717c9c" id="r_a0d33c522321b4ffe61c771ae8e717c9c"><td class="memItemLeft" align="right" valign="top"><a id="a0d33c522321b4ffe61c771ae8e717c9c" name="a0d33c522321b4ffe61c771ae8e717c9c"></a>
+std::wstring&#160;</td><td class="memItemRight" valign="bottom"><b>encrypt</b> (const std::wstring &amp;text)</td></tr>
+<tr class="separator:a0d33c522321b4ffe61c771ae8e717c9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7193827c1507ed8bd8eb49903a12d5b3" id="r_a7193827c1507ed8bd8eb49903a12d5b3"><td class="memItemLeft" align="right" valign="top"><a id="a7193827c1507ed8bd8eb49903a12d5b3" name="a7193827c1507ed8bd8eb49903a12d5b3"></a>
+std::wstring&#160;</td><td class="memItemRight" valign="bottom"><b>decrypt</b> (const std::wstring &amp;text)</td></tr>
+<tr class="separator:a7193827c1507ed8bd8eb49903a12d5b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:acabc7bc66a162ea84ef631f1f5ee160c" id="r_acabc7bc66a162ea84ef631f1f5ee160c"><td class="memItemLeft" align="right" valign="top"><a id="acabc7bc66a162ea84ef631f1f5ee160c" name="acabc7bc66a162ea84ef631f1f5ee160c"></a>
+unsigned&#160;</td><td class="memItemRight" valign="bottom"><b>cols</b></td></tr>
+<tr class="memdesc:acabc7bc66a162ea84ef631f1f5ee160c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Количество столбцов таблицы (ключ) <br /></td></tr>
+<tr class="separator:acabc7bc66a162ea84ef631f1f5ee160c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Шифрование методом табличной маршрутной перестановки. </p>
+<p>Класс реализует алгоритм табличной маршрутной перестановки. Текст записывается в таблицу построчно слева направо, а считывается по столбцам справа налево сверху вниз. Ключ — количество столбцов таблицы (должно быть &gt;= 2). </p>
+</div><h2 class="groupheader">Конструктор(ы)</h2>
+<a id="a0a189d0948685fe8d6e7548b01db45ae" name="a0a189d0948685fe8d6e7548b01db45ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a189d0948685fe8d6e7548b01db45ae">&#9670;&#160;</a></span>modBetaCipher()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">modBetaCipher::modBetaCipher </td>
+          <td>(</td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>key</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор шифратора. </p>
+<p>Конструктор класса <a class="el" href="classmodBetaCipher.html" title="Шифрование методом табличной маршрутной перестановки.">modBetaCipher</a>.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">key</td><td>Количество столбцов таблицы (должно быть &gt;= 2). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс исключения для ошибок криптографических операций.">cipher_error</a></td><td>Если ключ меньше 2.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Инициализирует количество столбцов таблицы. Проверяет валидность ключа. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">key</td><td>Количество столбцов таблицы. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс исключения для ошибок криптографических операций.">cipher_error</a></td><td>Если ключ меньше 2. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">Методы</h2>
+<a id="a7193827c1507ed8bd8eb49903a12d5b3" name="a7193827c1507ed8bd8eb49903a12d5b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7193827c1507ed8bd8eb49903a12d5b3">&#9670;&#160;</a></span>decrypt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring modBetaCipher::decrypt </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>text</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Расшифрование текста. </p>
+<p>Расшифрование текста методом маршрутной перестановки.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>Шифротекст (только заглавные русские буквы). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Открытый текст. </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс исключения для ошибок криптографических операций.">cipher_error</a></td><td>Если текст пуст.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Выполняет обратное преобразование: шифротекст записывается в таблицу по столбцам справа налево, сверху вниз, а считывается построчно слева направо. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>Шифротекст. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Открытый текст. </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс исключения для ошибок криптографических операций.">cipher_error</a></td><td>Если текст пуст. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a0d33c522321b4ffe61c771ae8e717c9c" name="a0d33c522321b4ffe61c771ae8e717c9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d33c522321b4ffe61c771ae8e717c9c">&#9670;&#160;</a></span>encrypt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::wstring modBetaCipher::encrypt </td>
+          <td>(</td>
+          <td class="paramtype">const std::wstring &amp;&#160;</td>
+          <td class="paramname"><em>text</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Зашифрование текста. </p>
+<p>Зашифрование текста методом маршрутной перестановки.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>Открытый текст (только заглавные русские буквы). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Шифротекст. </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс исключения для ошибок криптографических операций.">cipher_error</a></td><td>Если текст пуст.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Текст записывается в таблицу построчно слева направо. Считывание выполняется по столбцам справа налево, сверху вниз. Неполная последняя строка заполняется символом-заполнителем '_', который не включается в результат. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>Открытый текст. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Шифротекст. </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classcipher__error.html" title="Класс исключения для ошибок криптографических операций.">cipher_error</a></td><td>Если текст пуст. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li><a class="el" href="modBetaCipher_8h_source.html">modBetaCipher.h</a></li>
+<li><a class="el" href="modBetCipher_8h_source.html">modBetCipher.h</a></li>
+<li><a class="el" href="modBetaCipher_8cpp.html">modBetaCipher.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

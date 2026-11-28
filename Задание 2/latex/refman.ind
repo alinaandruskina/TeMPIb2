@@ -1,0 +1,52 @@
+\begin{theindex}
+
+  \item {cipher\_error}, \hyperpage{7}
+    \subitem {cipher\_error}, \hyperpage{8}
+  \item {cipher\_error.h}, \hyperpage{13}
+
+  \indexspace
+
+  \item {decrypt}
+    \subitem {modBetaCipher}, \hyperpage{10}
+
+  \indexspace
+
+  \item {encrypt}
+    \subitem {modBetaCipher}, \hyperpage{11}
+
+  \indexspace
+
+  \item {isValid}
+    \subitem {main.cpp}, \hyperpage{16}
+
+  \indexspace
+
+  \item {Key3\_fixture}, \hyperpage{8}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{16}
+    \subitem {test\_beta.cpp}, \hyperpage{21}
+  \item {main.cpp}, \hyperpage{15}
+    \subitem {isValid}, \hyperpage{16}
+    \subitem {main}, \hyperpage{16}
+  \item {modBetaCipher}, \hyperpage{9}
+    \subitem {decrypt}, \hyperpage{10}
+    \subitem {encrypt}, \hyperpage{11}
+    \subitem {modBetaCipher}, \hyperpage{10}
+  \item {modBetaCipher.cpp}, \hyperpage{17}
+  \item {modBetaCipher.h}, \hyperpage{18}
+
+  \indexspace
+
+  \item {SUITE}
+    \subitem {test\_beta.cpp}, \hyperpage{21, 22}
+
+  \indexspace
+
+  \item {test\_beta.cpp}, \hyperpage{20}
+    \subitem {main}, \hyperpage{21}
+    \subitem {SUITE}, \hyperpage{21, 22}
+
+\end{theindex}
